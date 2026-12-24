@@ -18,6 +18,24 @@
 
 ---
 
+## Screenshots
+
+### Welcome
+![supradim Security Welcome](docs/screenshots/01-welcome.png)
+
+| Security Overview | Start Scan |
+| :---: | :---: |
+| ![Overview](docs/screenshots/02-overview.png) | ![Start Scan](docs/screenshots/03-start-scan.png) |
+
+| Findings Triage | Red Teaming |
+| :---: | :---: |
+| ![Findings](docs/screenshots/04-findings.png) | ![Red Teaming](docs/screenshots/05-red-teaming.png) |
+
+### Security Bot
+![Security Bot](docs/screenshots/06-security-bot.png)
+
+---
+
 ## Overview
 
 `supradim Security` provides a focused security workspace that brings together:
