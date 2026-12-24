@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.db
+.venv/
+venv/
+*.log
+
+# OS
+.DS_Store
+
+# Local design references (excluded from repo)
+Devin-Security-参考设计.md
+security-intro.png
+security-overview.png
+security-start-scan.png
+security-bot.png
+red-teaming.png

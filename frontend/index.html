@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>supradim 超弦维度 — Security</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell is-intro">
+    <!-- Single Security-only Sidebar -->
+    <aside class="workspace-sidebar" id="workspace-sidebar">
+      <div class="brand-header" data-route="intro" role="button" tabindex="0" title="Back to welcome">
+        <div class="brand-mark-box">
+          <svg class="supradim-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <polygon points="24,10 46,10 34,42 12,42" stroke="#b8ff4e" stroke-width="4.2" stroke-linejoin="miter"/>
+            <polygon points="30,22 52,22 40,54 18,54" stroke="#b8ff4e" stroke-width="4.2" stroke-linejoin="miter"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">supradim</div>
+          <div class="brand-sub">超弦维度 · Security</div>
+        </div>
+      </div>
+
+      <button class="sidebar-cta-btn" data-route="start-scan">
+        <span data-icon="plus"></span>
+        <span>New Security Scan</span>
+      </button>
+
+      <div class="nav-group-label">Security Workspace</div>
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <button class="nav-item" data-route="overview">
+          <span data-icon="overview"></span>
+          <span>Overview</span>
+        </button>
+        <button class="nav-item" data-route="findings">
+          <span data-icon="findings"></span>
+          <span>Findings</span>
+          <span class="nav-badge" id="nav-findings-badge" hidden>0</span>
+        </button>
+        <button class="nav-item" data-route="red-teaming">
+          <span data-icon="target"></span>
+          <span>Red Teaming</span>
+        </button>
+        <button class="nav-item" data-route="threats">
+          <span data-icon="shield"></span>
+          <span>Threats</span>
+        </button>
+        <button class="nav-item" data-route="bot">
+          <span data-icon="bot"></span>
+          <span>Security Bot</span>
+        </button>
+      </nav>
+
+      <div class="nav-group-label" style="margin-top:16px;">Integrations</div>
+      <nav class="sidebar-nav">
+        <button class="nav-item" data-route="connections">
+          <span data-icon="plug"></span>
+          <span>Connections</span>
+          <span class="nav-badge nav-badge-subtle" id="nav-conn-badge" hidden>0</span>
+        </button>
+        <button class="nav-item" data-route="plugins">
+          <span data-icon="grid"></span>
+          <span>Plugins</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-section" style="margin-top:18px;">
+        <div class="section-label">
+          <span>Recent Scans</span>
+          <span class="section-count" id="sidebar-scans-count">0</span>
+        </div>
+        <div id="sidebar-scans-list"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="workspace-user">
+          <div class="user-avatar">K</div>
+          <div class="user-meta">
+            <div class="user-name">Kelvin</div>
+            <div class="user-role">Local Demo</div>
+          </div>
+        </div>
+        <button class="icon-btn" id="sidebar-reset-btn" title="Reset demo state">
+          <span data-icon="reset"></span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-canvas" id="main-canvas">
+      <div id="view-root" class="view-root"></div>
+    </main>
+  </div>
+
+  <!-- Modal / Drawer Container -->
+  <div id="modal-root" class="modal-root" hidden></div>
+  <div id="toast-root" class="toast-root"></div>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>
