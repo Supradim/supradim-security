@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="frontend/assets/supradim-logo.jpg" alt="supradim 超弦维度" width="180" />
+  <a href="https://supradim.com/">
+    <img src="frontend/assets/supradim-logo.jpg" alt="supradim 超弦维度 — AI Security Workspace" width="180" />
+  </a>
 </p>
 
 <h1 align="center">supradim Security</h1>
@@ -10,6 +12,7 @@
 </p>
 
 <p align="center">
+  <a href="https://supradim.com/"><img alt="Website" src="https://img.shields.io/badge/Website-supradim.com-b8ff4e?style=flat-square&labelColor=0f130f" /></a>
   <img alt="Backend" src="https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square" />
   <img alt="Storage" src="https://img.shields.io/badge/Storage-SQLite-0f130f?style=flat-square" />
   <img alt="Frontend" src="https://img.shields.io/badge/Frontend-Vanilla%20ESM-b8ff4e?style=flat-square&labelColor=0f130f" />
@@ -130,5 +133,5 @@ Red teaming workflows are strictly designed for **assets you own or have explici
 ---
 
 <p align="center">
-  © 2026 supradim (超弦维度)
+  © 2026 <a href="https://supradim.com/">supradim (超弦维度)</a> · Also explore <a href="https://github.com/Supradim/Anti-Artex">Anti-Artex</a>
 </p>
